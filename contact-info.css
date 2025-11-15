@@ -1,0 +1,76 @@
+.contact-info,.contact-info-nav,.language-btn {
+     margin: 50px 180px 30px 180px;
+    
+}
+.contact-info{
+    font-weight: bold;
+}
+.contact-info a,.contact-info-nav a{
+    color:rgba(255, 255, 255, 0.7);
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+ 
+.contact-info-nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    row-gap: 10px;
+    justify-content: space-between;
+}
+.language-btn select{
+ display: block;
+  background-color: transparent;
+    width:150px;
+    height:40px;
+    color: white;
+    font-size:20px;
+    border:1px solid white;
+    padding:0px 10px;
+}
+.language-btn p{
+   color:rgba(255, 255, 255, 0.7);
+    margin: 40px 0px;
+    font-size: 18px;
+}
+.language-btn a{
+    color: blue;
+}
+#last{
+    color:grey;
+    font-size:16px;
+}
+@media (max-width:599px){
+    .contact-info-nav{
+        grid-template-columns: 1fr;
+    }
+    .contact-info,.contact-info-nav {
+        margin-left:10px;
+    }
+    .language-btn{
+        margin-left: 10px;
+    }
+    .register-info{
+        margin-right: 10px;
+        margin-bottom: 10px;
+    }
+    .register-info-membership{
+    margin-left: 30px;
+    width:100%;
+    font-size: 17px;
+   }
+}
+@media (min-width:560px) and (max-width:959px){
+    .contact-info-nav{
+        grid-template-columns: repeat(2,1fr);
+    }
+   .register-info-membership{
+    margin-left: 30px;
+    width:100%;
+   }
+}
+@media (min-width:960px) and (max-width:1279px){
+    .contact-info-nav{
+        grid-template-columns: repeat(3,repeat);
+    }
+    
+}

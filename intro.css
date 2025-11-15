@@ -1,0 +1,124 @@
+main{
+    display:flex;
+    flex:1;
+    background-image: url(background-img1.jpg);
+    width:100%;
+    background-repeat: no-repeat;
+    background-size: auto;
+}
+main .box{
+    width:100%;
+    opacity:0.8;
+    background-color: black;
+}
+.header{
+    display: flex;
+    justify-content:space-between;
+    margin:20px 130px 100px 130px;
+}
+.right-section{
+  display:flex;
+  justify-content:space-between;
+  margin-top:20px;
+}
+.right-section select{
+   display:flex;
+  justify-content:space-evenly;
+    background-color: transparent;
+    width:150px;
+    height:40px;
+    color: white;
+    font-size:20px;
+    border:1px solid white;
+    padding: 0px 10px;
+}
+.left-section img{
+  width:280px;
+  height:100px;
+  margin-top: -5px;
+}
+.right-section button{
+     color: white;
+     background-color:#E50914;
+     margin-left: 15px;
+     border: none;
+     font-weight: bold;
+     font-size: 18px;
+     border-radius: 6px;
+     width:80px;
+     height:40px;
+}
+.middle-section{
+  display:flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 180px;
+  color: white;
+  font-weight:bold;
+}
+.middle-section-info{
+  border:1px solid black;
+  width:720px;
+}
+.middle-section-info h1{
+   font-size: 60px;
+   text-align: center;
+}
+.middle-section-info .price{
+  font-size:28px;
+  text-align:center;  
+  border:1px solid black;
+}
+.middle-section-info .membership{
+  font-size: 20px;
+ text-align: center;
+}
+.middle-section-info input[type=text],.register-info input[type=text]{
+  width:420px;
+  background-color: transparent;
+  color:white;
+  border:1px solid white;
+  border-radius: 8px;
+  padding: 17px;
+  font-size: 22px;
+}
+.middle-section-info .get-started-button,.login-info .get-started-button{
+  margin-left: 15px;
+  width:240px;
+  padding:16px ;
+  background-color: #E50914;
+  border:none;
+ border-radius: 8px;
+ font-size:26px;
+ color:white;
+ font-weight: 600;
+}
+@media (max-width:599px){
+   .middle-section-info input[type=text]{
+    width:100%;
+    margin-bottom: 20px;
+    margin-left: 10px;
+   }
+   .header{
+    margin: 10px 30px;
+   }
+   .middle-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   }
+   .left-section img{
+    width:200px;
+   }
+}
+@media (min-width:560px) and (max-width:959px){
+   .middle-section-info input[type=text]{
+    width:300px;   
+   }
+}
+@media (min-width:960px) and (max-width:1279px){
+   .middle-section-info input[type=text]{
+    width:420px;   
+   }
+}
